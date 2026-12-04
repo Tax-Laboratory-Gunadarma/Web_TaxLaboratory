@@ -7,7 +7,7 @@ export const TIMELINE_DATA = [
     step: "1",
     date: "TBA",
     title: "Pengumpulan Berkas",
-    desc: "Isi form & upload CV pendaftaran.",
+    desc: "Upload berkas pendaftaran melalui link resmi yang telah disediakan",
     icon: (
       <svg
         className="w-6 h-6 shrink-0 text-orange-500"
@@ -28,7 +28,7 @@ export const TIMELINE_DATA = [
     step: "2",
     date: "TBA",
     title: "Lolos Berkas",
-    desc: "Pemberitahuan via email resmi.",
+    desc: "Peserta yang lolos berkas akan diumumkan melalui Instagram TaxLaboratorium dan grup WhatsApp calon asisten.",
     icon: (
       <svg
         className="w-6 h-6 shrink-0 text-emerald-500"
@@ -49,7 +49,7 @@ export const TIMELINE_DATA = [
     step: "3",
     date: "TBA",
     title: "Tes Pengetahuan",
-    desc: "Ujian tertulis teori pajak dasar.",
+    desc: "Ujian tertulis teori tentang perpajakan",
     icon: (
       <svg
         className="w-6 h-6 shrink-0 text-purple-600"
@@ -90,8 +90,17 @@ export const TIMELINE_DATA = [
   {
     step: "5",
     date: "TBA",
-    title: "Tes Tutor & Wawancara",
-    desc: "Simulasi mengajar Asisten.",
+    title: "Tes Keahlian & Wawancara",
+    desc: (
+      <>
+        <span className="block">
+          <strong className="text-purple-700">Asisten Lab:</strong> Tes Tutor & Wawancara.
+        </span>
+        <span className="block mt-2">
+          <strong className="text-orange-600">IT Support:</strong> Tes Design & Wawancara.
+        </span>
+      </>
+    ),
     icon: (
       <svg
         className="w-6 h-6 shrink-0 text-rose-500"
@@ -154,7 +163,7 @@ export const TIMELINE_DATA = [
     step: "8",
     date: "TBA",
     title: "Final Asisten & IT",
-    desc: "Pengumuman Akhir Oprec 2026.",
+    desc: "Pengumuman Akhir Oprec 2027/2028.",
     icon: (
       <svg
         className="w-6 h-6 shrink-0 text-amber-500"
