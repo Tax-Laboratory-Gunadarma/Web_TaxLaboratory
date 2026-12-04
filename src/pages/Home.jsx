@@ -215,19 +215,54 @@ export default function Home() {
           </ScrollReveal>
 
           <aside className="lg:col-span-4 flex flex-col gap-6">
-            {isOprecOpen && (
-              <ScrollReveal delay={150} className="h-full flex flex-col">
-                <div className="bg-orange-50 rounded-xl p-8 border border-orange-100 flex-grow flex flex-col justify-center hover:border-orange-300 transition-colors shadow-sm">
-                  <span className="bg-orange-500 text-white px-3 py-1 rounded text-xs font-bold uppercase tracking-widest mb-4 w-max">Rekrutmen Belum di Buka</span>
-                  <h3 className="text-2xl font-black text-gray-900 mb-3">Oprec Asisten Lab</h3>
-                  <p className="text-gray-600 mb-6">Pendaftaran asisten angkatan 2026 telah dibuka. Persiapkan dirimu untuk bergabung bersama Lab Akuntansi Pajak.</p>
-                  <Link to="/oprec" className="bg-orange-500 text-white font-bold px-6 py-3 rounded-lg text-center hover:bg-orange-600 transition-colors shadow-sm">
-                    Lihat Persyaratan
-                  </Link>
-                </div>
-              </ScrollReveal>
-            )}
-          </aside>
+  {isOprecOpen && (
+    <ScrollReveal delay={150} className="h-full flex flex-col">
+      <div className="relative flex-grow flex flex-col">
+
+        {/* BADGE di area lekukan */}
+        <span className="absolute top-0 right-0 flex h-11 w-[140px] items-center justify-center rounded-full bg-orange-500 text-sm font-black uppercase tracking-widest text-white">
+          Dibuka
+        </span>
+
+        {/* BENTUK CARD */}
+        <div className="flex-grow flex flex-col [filter:drop-shadow(0_1px_3px_rgba(0,0,0,0.12))]">
+
+          {/* Tab kiri atas */}
+          <div className="relative h-[52px] w-[calc(100%-148px)] rounded-t-3xl bg-white">
+            <div className="absolute bottom-0 left-full h-6 w-6 bg-[radial-gradient(circle_at_top_right,transparent_23.5px,white_24px)]" />
+          </div>
+
+          {/* Isi card */}
+          <div className="-mt-px flex-grow flex flex-col justify-between gap-6 rounded-b-3xl rounded-tr-3xl bg-white px-7 pb-7 pt-3">
+            <div>
+              <h3 className="text-3xl font-black leading-tight tracking-tight text-purple-900">
+                Open Recruitment <span className="block text-orange-500">2027/2028</span>
+              </h3>
+              <p className="mt-3 text-gray-600 leading-relaxed">
+                Persiapkan dirimu untuk bergabung bersama Lab Akuntansi Pajak.
+              </p>
+            </div>
+
+            <div className="border-y border-gray-100 py-4">
+              <p className="mb-2 text-xs text-gray-400">Posisi</p>
+              <ul className="grid grid-cols-2 divide-x divide-gray-200 font-bold text-gray-900">
+                <li>Asisten Lab</li>
+                <li className="pl-5">IT Support</li>
+              </ul>
+            </div>
+
+            <Link
+              to="/oprec"
+              className="rounded-full bg-orange-500 px-6 py-3.5 text-center font-bold text-white transition-colors hover:bg-purple-900"
+            >
+              Lihat Persyaratan
+            </Link>
+          </div>
+        </div>
+      </div>
+    </ScrollReveal>
+  )}
+</aside>
         </article>
       </section>
 

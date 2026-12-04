@@ -329,8 +329,8 @@ export default function Oprec() {
 
                   <div className="grid lg:grid-cols-2 gap-10">
                     {/* CARD ASISTEN */}
-                    <div className="bg-white rounded-[2.5rem] p-10 border border-slate-200 shadow-xl flex flex-col hover:border-purple-300 transition-colors">
-                      <figure className="w-full h-48 rounded-[2rem] overflow-hidden mb-8 border-4 border-white shadow-md relative group">
+                    <div className="bg-white rounded-[2.5rem] p-5 sm:p-10 border border-slate-200 shadow-xl flex flex-col hover:border-purple-300 transition-colors">
+                      <figure className="w-full aspect-[4/3] sm:aspect-video rounded-[1.5rem] sm:rounded-[2rem] overflow-hidden mb-8 border-4 border-white shadow-md relative group"> 
                         <div className="absolute inset-0 bg-gradient-to-b from-purple-900/40 to-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white font-bold z-10">
                           <span className="bg-black/30 backdrop-blur-sm px-4 py-2 rounded-xl">
                             Asisten 2026/2027
@@ -401,8 +401,8 @@ export default function Oprec() {
                     </div>
 
                     {/* CARD IT SUPPORT */}
-                    <div className="bg-slate-900 rounded-[2.5rem] p-10 border border-slate-800 shadow-xl flex flex-col hover:border-amber-400 transition-colors">
-                      <figure className="w-full h-48 rounded-[2rem] overflow-hidden mb-8 border-4 border-slate-700 shadow-md relative group">
+                    <div className="bg-slate-900 rounded-[2.5rem] p-5 sm:p-10 border border-slate-800 shadow-xl flex flex-col hover:border-amber-400 transition-colors">
+                    <figure className="w-full aspect-[4/3] sm:aspect-video rounded-[1.5rem] sm:rounded-[2rem] overflow-hidden mb-8 border-4 border-slate-700 shadow-md relative group">
                         <div className="absolute inset-0 bg-gradient-to-b from-black/40 to-black/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white font-bold z-10">
                           <span className="bg-black/30 backdrop-blur-sm px-4 py-2 rounded-xl">
                             IT Support 2026/2027
@@ -500,7 +500,7 @@ export default function Oprec() {
                       Jadwal Seleksi
                     </h2>
                     <h3 className="text-4xl md:text-5xl font-black text-slate-900">
-                      Timeline Oprec 2027
+                      Timeline Oprec 2027/2028
                     </h3>
                   </header>
 
@@ -529,7 +529,7 @@ export default function Oprec() {
              <div className="w-20 h-20 bg-orange-100 text-orange-600 rounded-2xl mx-auto mb-10 flex items-center justify-center text-4xl shadow-md">
                <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
              </div>
-             <h3 className="text-3xl md:text-4xl font-black text-slate-900 mb-6">Pendaftaran Oprec 2027</h3>
+             <h3 className="text-3xl md:text-4xl font-black text-slate-900 mb-6">Pendaftaran Oprec 2027/2028</h3>
              <p className="text-slate-500 font-medium leading-relaxed max-w-lg mx-auto mb-8">
                Tax Laboratory kembali membuka Open Recruitment untuk posisi Asisten Laboratorium dan IT Support. Siapkan berkas registrasi, lalu daftar melalui tautan resmi di bawah ini.
              </p>
